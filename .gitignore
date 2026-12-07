@@ -2,3 +2,17 @@
 Thumbs.db
 node_modules/
 *.log
+
+# 本地验证截图（不入库）
+assets/mochi/_*.png
+
+# 皮肤原始大图（运行时不用，只用于重新生成 450x460 帧）
+assets/mochi/src/*.png
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 工具临时目录
+.playwright-cli/
+.vscode/

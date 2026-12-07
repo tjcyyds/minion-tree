@@ -1,19 +1,21 @@
-"""把小黄人贴图与重标后的眼睛坐标写回 index.html。
+"""把当前 frame-*.webp 贴图与眼睛坐标表写回 index.html。
 
-可重复运行：改完 assets/mochi/minion-*.webp 后重跑本脚本即可。
-原始文件备份为 index.html.bak（仅在第一次运行时创建）。
+可重复运行：换了一套角色（先跑 build_skins.py）后重跑本脚本即可。
+可选参数：页面标题。原始文件备份为 index.html.bak（仅在第一次运行时创建）。
 """
 import base64
 import json
 import pathlib
 import re
+import sys
 
 ROOT = pathlib.Path(".")
 HTML = ROOT / "index.html"
 BAK = ROOT / "index.html.bak"
 OUT = ROOT / "assets" / "mochi"
+DEFAULT_TITLE = "MochiTree — Lulu Edition"
 
-EYE_COMMENT = """      // [MINION PATCH] 小黄人版眼睛坐标：由 tools/build_frames.py 自动标定
+EYE_COMMENT = """      // [SPRITE PATCH] 眼睛坐标：全零表示使用原画自带的眼睛，运行时不再叠加瞳孔
 """
 
 
@@ -85,8 +87,9 @@ def main():
         print("釉色：已压低")
 
     # 6) 铭牌标题
-    src = src.replace("<title>MochiTree — Spatial Soft-Body Installation</title>",
-                      "<title>MochiTree — Minion Edition</title>", 1)
+    title = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TITLE
+    src, n = re.subn(r"<title>[^<]*</title>", f"<title>{title}</title>", src, count=1)
+    print(f"标题：{title}")
 
     # 7) 九宫格从“角度”改成“款式”：每只玩偶固定抽一张脸，不再按方位换算
     old_ang = """          u.uAngleIdx.value = clamp(angleDeg / 22.5, 0.0, 8.0);

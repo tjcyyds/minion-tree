@@ -2,7 +2,7 @@
   {
     "angle": 0,
     "skin": "s1.png",
-    "scale": 1.0,
+    "scale": 1.06,
     "re": [
       0.0,
       0.0,
@@ -21,7 +21,7 @@
   {
     "angle": 1,
     "skin": "s2.png",
-    "scale": 1.04,
+    "scale": 0.9,
     "re": [
       0.0,
       0.0,
@@ -40,7 +40,7 @@
   {
     "angle": 2,
     "skin": "s3.png",
-    "scale": 0.88,
+    "scale": 1.0,
     "re": [
       0.0,
       0.0,
@@ -59,7 +59,7 @@
   {
     "angle": 3,
     "skin": "s4.png",
-    "scale": 1.0,
+    "scale": 0.96,
     "re": [
       0.0,
       0.0,
@@ -78,7 +78,7 @@
   {
     "angle": 4,
     "skin": "s5.png",
-    "scale": 0.94,
+    "scale": 1.04,
     "re": [
       0.0,
       0.0,
@@ -97,7 +97,7 @@
   {
     "angle": 5,
     "skin": "s6.png",
-    "scale": 1.01,
+    "scale": 0.92,
     "re": [
       0.0,
       0.0,
@@ -116,7 +116,7 @@
   {
     "angle": 6,
     "skin": "s7.png",
-    "scale": 1.06,
+    "scale": 0.88,
     "re": [
       0.0,
       0.0,
@@ -135,7 +135,7 @@
   {
     "angle": 7,
     "skin": "s8.png",
-    "scale": 0.92,
+    "scale": 1.1,
     "re": [
       0.0,
       0.0,
@@ -154,7 +154,7 @@
   {
     "angle": 8,
     "skin": "s9.png",
-    "scale": 1.12,
+    "scale": 1.0,
     "re": [
       0.0,
       0.0,
